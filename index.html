@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-versao="padrao">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabrielle Oliveira | Estética Avançada em Caieiras · Lipo sem corte e bronze</title>
+<meta name="description" content="Lipo sem corte, bronze perfeito e tratamentos corporais em Caieiras (SP). Mais de 7 anos de experiência, mais de 1.000 mulheres transformadas e nota 5,0 no Google.">
+<meta name="theme-color" content="#F7F2EC">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Gabrielle Oliveira | Estética Avançada">
+<meta property="og:description" content="Lipo sem corte e bronze perfeito em Caieiras. Agende sua avaliação pelo WhatsApp.">
+<meta property="og:image" content="img/gabi-hero.jpg">
+<link rel="icon" type="image/png" href="img/monograma.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>
+/* Versão de época: Natal (20/11 a 25/12), Ano Novo (26/12 a 31/12), padrão no resto do ano.
+   Para pré-visualizar: ?versao=natal | ?versao=ano-novo | ?versao=padrao */
+(function () {
+  var d = new Date(), m = d.getMonth() + 1, dia = d.getDate(), v = 'padrao';
+  if ((m === 11 && dia >= 20) || (m === 12 && dia <= 25)) v = 'natal';
+  else if (m === 12 && dia >= 26) v = 'ano-novo';
+  var p = new URLSearchParams(location.search).get('versao');
+  if (p === 'natal' || p === 'ano-novo' || p === 'padrao') v = p;
+  var el = document.documentElement;
+  el.setAttribute('data-versao', v);
+  el.classList.add('js');
+})();
+</script>
+</head>
+<body>
+
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Faixa de época -->
+<div class="faixa" data-v="natal">
+  <span class="faixa__estrela" aria-hidden="true"></span>
+  <p>Especial de Natal · Presenteie-se com uma avaliação</p>
+  <a class="js-wa" data-msg="Olá, Gabi! Vi o especial de Natal no site e gostaria de agendar uma avaliação." href="https://wa.me/5511966367618">Agendar</a>
+</div>
+<div class="faixa" data-v="ano-novo">
+  <span class="faixa__estrela" aria-hidden="true"></span>
+  <p>Verão <span class="js-ano">2027</span> · Garanta seu horário para a lipo sem corte e o bronze</p>
+  <a class="js-wa" data-msg="Olá, Gabi! Quero começar o ano cuidando de mim. Gostaria de agendar uma avaliação." href="https://wa.me/5511966367618">Agendar</a>
+</div>
+
+<!-- Navegação -->
+<header class="topo" id="topo">
+  <div class="topo__in">
+    <a class="marca" href="#inicio" aria-label="Gabrielle Oliveira Estética Avançada, início">
+      <img src="img/monograma.png" alt="" width="44" height="44">
+      <span class="marca__txt">
+        <span class="marca__nome">Gabrielle Oliveira</span>
+        <span class="marca__sub">Estética Avançada</span>
+      </span>
+    </a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#lipo">Lipo sem corte</a>
+      <a href="#bronze">Bronze</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#clinica">A clínica</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+      <a class="btn btn--cheio menu__cta js-wa" href="https://wa.me/5511966367618">Agendar avaliação</a>
+    </nav>
+    <a class="btn btn--linha topo__cta js-wa" href="https://wa.me/5511966367618">Agendar avaliação</a>
+    <button class="hamb" id="hamb" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- 1. Hero -->
+<section class="hero" id="inicio">
+  <div class="brilhos" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="hero__in">
+    <div class="hero__txt">
+      <p class="sobretitulo hero__anim" style="--d:.1s">Estética avançada · Caieiras, SP</p>
+
+      <h1 class="hero__titulo">
+        <span data-v="padrao">
+          <span class="linha"><span style="--d:.2s">Seu corpo</span></span>
+          <span class="linha"><span style="--d:.32s">do verão,</span></span>
+          <span class="linha"><span style="--d:.44s"><em>sem cirurgia.</em></span></span>
+        </span>
+        <span data-v="natal">
+          <span class="linha"><span style="--d:.2s">Neste Natal,</span></span>
+          <span class="linha"><span style="--d:.32s">o presente</span></span>
+          <span class="linha"><span style="--d:.44s"><em>é você.</em></span></span>
+        </span>
+        <span data-v="ano-novo">
+          <span class="linha"><span style="--d:.2s">Comece <span class="js-ano">2027</span></span></span>
+          <span class="linha"><span style="--d:.32s">com o corpo</span></span>
+          <span class="linha"><span style="--d:.44s"><em>que você quer.</em></span></span>
+        </span>
+      </h1>
+
+      <p class="hero__sub hero__anim" style="--d:.7s" data-v="padrao">Lipo sem corte e bronze perfeito em Caieiras. Protocolos personalizados para reduzir medidas e realçar o seu corpo, com o cuidado de quem já transformou mais de 1.000 mulheres.</p>
+      <p class="hero__sub hero__anim" style="--d:.7s" data-v="natal">Presenteie-se com o cuidado que você merece. Lipo sem corte e bronze perfeito para chegar às festas se sentindo ainda mais linda.</p>
+      <p class="hero__sub hero__anim" style="--d:.7s" data-v="ano-novo">Verão, bronze em dia e medidas a menos. Comece o ano cuidando de você com a lipo sem corte e o bronze da Gabi.</p>
+
+      <div class="hero__acoes hero__anim" style="--d:.85s">
+        <a class="btn btn--cheio js-wa" href="https://wa.me/5511966367618">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.400a.5.5 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.500a1 1 0 0 0-.700.300 2.900 2.900 0 0 0-.900 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .200-1.200c-.1-.200-.300-.200-.500-.400Z"/></svg>
+          Agendar avaliação
+        </a>
+        <a class="link-seta" href="#lipo">Ver resultados <span aria-hidden="true">→</span></a>
+      </div>
+
+      <div class="hero__google hero__anim" style="--d:1s">
+        <span class="estrelas" aria-hidden="true">★★★★★</span>
+        <span><strong>5,0</strong> no Google · 51 avaliações</span>
+      </div>
+    </div>
+
+    <div class="hero__foto">
+      <div class="arco arco--linha" aria-hidden="true"></div>
+      <div class="arco arco--foto">
+        <img src="img/gabi-hero.jpg" alt="Gabrielle Oliveira, especialista em lipo sem corte e estética corporal" width="1024" height="1340" data-parallax="0.08" fetchpriority="high">
+      </div>
+      <div class="selo" aria-hidden="true">
+        <svg viewBox="0 0 200 200">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circ" textLength="486">LIPO SEM CORTE · BRONZE PERFEITO · ESTÉTICA CORPORAL ·</textPath></text>
+        </svg>
+        <img src="img/monograma.png" alt="" width="60" height="60">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Assinatura -->
+<section class="assinatura" aria-label="A assinatura Gabrielle Oliveira">
+  <img class="assinatura__marca" src="img/monograma.png" alt="" width="360" height="361" loading="lazy" aria-hidden="true">
+  <div class="assinatura__in">
+    <p class="assinatura__rot" data-reveal>A assinatura Gabrielle Oliveira</p>
+    <p class="assinatura__frase">
+      <span class="linha"><span data-reveal="linha">Cada corpo tem a sua história.</span></span>
+      <span class="linha"><span data-reveal="linha" style="--d:.14s"><em>O meu trabalho é realçar a sua.</em></span></span>
+    </p>
+    <p class="assinatura__nome" data-reveal style="--d:.3s"><span aria-hidden="true"></span>Gabrielle Oliveira</p>
+    <ul class="pilares">
+      <li data-reveal style="--d:.1s"><b>I</b><span>Avaliação individual</span><small>Antes de qualquer sessão, uma conversa para entender o seu corpo e o seu objetivo.</small></li>
+      <li data-reveal style="--d:.2s"><b>II</b><span>Protocolo sob medida</span><small>Nada de pacote pronto: o tratamento é montado para você.</small></li>
+      <li data-reveal style="--d:.3s"><b>III</b><span>Acompanhamento de perto</span><small>A Gabi acompanha a sua evolução em cada etapa.</small></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 2. Números -->
+<section class="numeros" aria-label="Números">
+  <div class="numeros__in">
+    <div class="numero" data-reveal>
+      <p class="numero__valor">+<span data-contar="7">7</span></p>
+      <p class="numero__rot">anos de experiência</p>
+    </div>
+    <div class="numero" data-reveal style="--d:.12s">
+      <p class="numero__valor">+<span data-contar="1000">1.000</span></p>
+      <p class="numero__rot">mulheres transformadas</p>
+    </div>
+    <div class="numero" data-reveal style="--d:.24s">
+      <p class="numero__valor"><span data-contar="5" data-decimais="1">5,0</span></p>
+      <p class="numero__rot">no Google, em 51 avaliações</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3. Lipo sem corte -->
+<section class="secao lipo" id="lipo">
+  <div class="cont lipo__grid">
+    <div class="lipo__txt">
+      <p class="sobretitulo" data-reveal>Tratamento em destaque</p>
+      <h2 class="titulo" data-reveal style="--d:.08s">Lipo sem corte: <em>medidas a menos, sem cirurgia.</em></h2>
+      <p class="texto" data-reveal style="--d:.16s">A lipo sem corte é o método da Gabi para tratar a gordura localizada sem cortes e sem cirurgia. Um protocolo estético montado para o seu corpo, que trabalha as regiões que mais incomodam: abdômen, costas e flancos.</p>
+
+      <ol class="passos">
+        <li data-reveal style="--d:.1s">
+          <span class="passos__n">01</span>
+          <div><h3>Para quem é</h3><p>Para quem convive com aquela gordura localizada que não sai com dieta e treino e quer reduzir medidas sem passar por cirurgia.</p></div>
+        </li>
+        <li data-reveal style="--d:.18s">
+          <span class="passos__n">02</span>
+          <div><h3>Como funciona</h3><p>Tudo começa com uma avaliação. A partir dela, a Gabi monta um protocolo de sessões na clínica e acompanha a sua evolução a cada etapa.</p></div>
+        </li>
+        <li data-reveal style="--d:.26s">
+          <span class="passos__n">03</span>
+          <div><h3>O que esperar</h3><p>Redução de medidas e um contorno mais definido ao longo do tratamento. Cada corpo responde no seu tempo, e o plano é ajustado para o seu.</p></div>
+        </li>
+      </ol>
+
+      <div class="acoes" data-reveal>
+        <a class="btn btn--cheio js-wa" data-msg="Olá, Gabi! Vim pelo site e gostaria de agendar uma avaliação para a lipo sem corte." href="https://wa.me/5511966367618">Quero minha avaliação</a>
+        <a class="link-seta" href="#depoimentos">Ler depoimentos <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="lipo__vis" data-reveal="img">
+      <div class="abas" role="tablist" aria-label="Região tratada">
+        <button class="aba is-ativa" role="tab" aria-selected="true" aria-controls="caso-abdomen" id="aba-abdomen">Abdômen</button>
+        <button class="aba" role="tab" aria-selected="false" aria-controls="caso-costas" id="aba-costas" tabindex="-1">Costas</button>
+      </div>
+
+      <div class="comparar is-ativo" id="caso-abdomen" role="tabpanel" aria-labelledby="aba-abdomen" style="--pos:50%">
+        <img src="img/abdomen-depois.jpg" alt="Abdômen depois do tratamento de lipo sem corte" width="665" height="1083" loading="lazy" draggable="false">
+        <div class="comparar__antes"><img src="img/abdomen-antes.jpg" alt="Abdômen antes do tratamento de lipo sem corte" width="665" height="1083" loading="lazy" draggable="false"></div>
+        <span class="etiqueta etiqueta--antes">Antes</span>
+        <span class="etiqueta etiqueta--depois">Depois</span>
+        <div class="comparar__alca" role="slider" tabindex="0" aria-label="Comparar antes e depois, abdômen" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <span class="comparar__botao" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+
+      <div class="comparar" id="caso-costas" role="tabpanel" aria-labelledby="aba-costas" style="--pos:50%" hidden>
+        <img src="img/costas-depois.jpg" alt="Costas depois do tratamento de lipo sem corte" width="475" height="549" loading="lazy" draggable="false">
+        <div class="comparar__antes"><img src="img/costas-antes.jpg" alt="Costas antes do tratamento de lipo sem corte" width="475" height="549" loading="lazy" draggable="false"></div>
+        <span class="etiqueta etiqueta--antes">Antes</span>
+        <span class="etiqueta etiqueta--depois">Depois</span>
+        <div class="comparar__alca" role="slider" tabindex="0" aria-label="Comparar antes e depois, costas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+          <span class="comparar__botao" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+        </div>
+      </div>
+
+      <p class="legenda"><span>Arraste para comparar</span> Resultados reais de clientes. Os resultados variam de pessoa para pessoa.</p>
+    </div>
+  </div>
+
+  <figure class="cont citacao" data-reveal>
+    <blockquote>“Realizei o tratamento de lipo sem cortes e fiquei extremamente feliz com o resultado.”</blockquote>
+    <figcaption>Jaqueline L. · avaliação no Google</figcaption>
+  </figure>
+</section>
+
+<!-- 4. Bronze -->
+<section class="secao bronze" id="bronze">
+  <div class="cont bronze__grid">
+    <div class="bronze__txt">
+      <p class="sobretitulo sobretitulo--claro" data-reveal>Bronze perfeito</p>
+      <h2 class="titulo" data-reveal style="--d:.08s">O bronze que <em>todo mundo elogia.</em></h2>
+      <p class="texto" data-reveal style="--d:.16s">Cor uniforme, marquinha desenhada e aquele brilho de quem acabou de voltar da praia. O bronze da Gabi é um dos mais elogiados pelas clientes, e é o jeito perfeito de chegar ao verão pronta.</p>
+
+      <div class="bronze__falas">
+        <figure data-reveal style="--d:.1s">
+          <blockquote>“O bronze é o melhor que já vi. Super indico!”</blockquote>
+          <figcaption>Tábata S.</figcaption>
+        </figure>
+        <figure data-reveal style="--d:.2s">
+          <blockquote>“Melhor bronze, sem dúvidas.”</blockquote>
+          <figcaption>Jade A.</figcaption>
+        </figure>
+      </div>
+
+      <div class="acoes" data-reveal>
+        <a class="btn btn--ouro js-wa" data-msg="Olá, Gabi! Vim pelo site e gostaria de agendar meu bronze." href="https://wa.me/5511966367618">Agendar meu bronze</a>
+        <a class="link-seta link-seta--claro js-wa" data-msg="Olá, Gabi! Gostaria de tirar umas dúvidas sobre o bronze." href="https://wa.me/5511966367618">Tirar dúvidas <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="bronze__fotos">
+      <figure class="bronze__f bronze__f--1" data-reveal="img"><img src="img/bronze-praia-2.jpg" alt="Cliente na praia com o bronze feito na clínica" width="893" height="1037" loading="lazy" data-parallax="0.07"></figure>
+      <figure class="bronze__f bronze__f--2" data-reveal="img" style="--d:.15s"><img src="img/bronze-praia-1.jpg" alt="Cliente tomando sol na praia com o bronze feito na clínica" width="864" height="1009" loading="lazy" data-parallax="0.12"></figure>
+      <figure class="bronze__f bronze__f--3" data-reveal="img" style="--d:.3s"><img src="img/bronze-resultado.jpg" alt="Resultado do bronze com marquinha" width="464" height="821" loading="lazy"></figure>
+    </div>
+    <p class="bronze__nota" data-reveal>Clientes da Gabi, com o bronze feito na clínica</p>
+  </div>
+</section>
+
+<!-- 5. Outros tratamentos -->
+<section class="secao tratamentos" id="tratamentos">
+  <div class="cont">
+    <div class="cabeca">
+      <p class="sobretitulo" data-reveal>Corpo e emagrecimento</p>
+      <h2 class="titulo" data-reveal style="--d:.08s">Outros tratamentos <em>corporais.</em></h2>
+    </div>
+
+    <ul class="lista">
+      <li data-reveal>
+        <a class="lista__item js-wa" data-msg="Olá, Gabi! Gostaria de saber mais sobre o tratamento de gordura localizada." href="https://wa.me/5511966367618">
+          <span class="lista__n">01</span>
+          <h3>Gordura localizada</h3>
+          <p>Protocolos focados em abdômen, costas e flancos, para afinar o contorno nas regiões que mais incomodam.</p>
+          <span class="lista__btn">Agendar <i aria-hidden="true">→</i></span>
+        </a>
+      </li>
+      <li data-reveal style="--d:.08s">
+        <a class="lista__item js-wa" data-msg="Olá, Gabi! Gostaria de saber mais sobre o tratamento de celulite." href="https://wa.me/5511966367618">
+          <span class="lista__n">02</span>
+          <h3>Celulite</h3>
+          <p>Tratamento para suavizar o aspecto da celulite e deixar a pele mais lisa e uniforme.</p>
+          <span class="lista__btn">Agendar <i aria-hidden="true">→</i></span>
+        </a>
+      </li>
+      <li data-reveal style="--d:.16s">
+        <a class="lista__item js-wa" data-msg="Olá, Gabi! Gostaria de saber mais sobre os protocolos de emagrecimento e redução de medidas." href="https://wa.me/5511966367618">
+          <span class="lista__n">03</span>
+          <h3>Emagrecimento e redução de medidas</h3>
+          <p>Protocolos com acompanhamento para quem quer secar, perder medidas e manter o resultado.</p>
+          <span class="lista__btn">Agendar <i aria-hidden="true">→</i></span>
+        </a>
+      </li>
+    </ul>
+
+    <figure class="citacao citacao--menor" data-reveal>
+      <blockquote>“Fiz um procedimento para celulite que melhorou da água pro vinho o aspecto da minha perna.”</blockquote>
+      <figcaption>Tábata S. · avaliação no Google</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 6. Sobre -->
+<section class="secao sobre" id="sobre">
+  <div class="cont sobre__grid">
+    <div class="sobre__foto">
+      <div class="moldura" data-reveal="img">
+        <img src="img/gabi-sobre.jpg" alt="Retrato de Gabrielle Oliveira" width="1200" height="1500" loading="lazy" data-parallax="0.07">
+      </div>
+      <span class="sobre__linha" aria-hidden="true"></span>
+    </div>
+    <div class="sobre__txt">
+      <p class="sobretitulo" data-reveal>Sobre a Gabi</p>
+      <h2 class="titulo" data-reveal style="--d:.08s">Cuidado de verdade, <em>resultado que aparece.</em></h2>
+      <p class="texto" data-reveal style="--d:.16s">Gabrielle Oliveira é especialista em lipo sem corte e estética corporal. Em mais de 7 anos de atuação, já acompanhou a transformação de mais de 1.000 mulheres.</p>
+      <p class="texto" data-reveal style="--d:.22s">Quem passa pela clínica fala do resultado e também do jeito dela: alegre, carinhosa e dedicada em cada atendimento. Aqui, cada protocolo é pensado para o seu corpo e para o seu objetivo.</p>
+      <figure class="sobre__fala" data-reveal style="--d:.28s">
+        <blockquote>“É dedicada no que faz, comprometida, atende a gente com alegria. Saio de lá sempre linda.”</blockquote>
+        <figcaption>Jéssica C. · avaliação no Google</figcaption>
+      </figure>
+      <div class="acoes" data-reveal>
+        <a class="btn btn--cheio js-wa" data-msg="Olá, Gabi! Vim pelo site e gostaria de agendar uma avaliação com você." href="https://wa.me/5511966367618">Agendar com a Gabi</a>
+        <a class="link-seta" href="https://www.instagram.com/estetica_gabrielleoliveira/" target="_blank" rel="noopener">Ver o Instagram <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7. A clínica -->
+<section class="secao clinica" id="clinica">
+  <div class="cont">
+    <div class="cabeca cabeca--lado">
+      <div>
+        <p class="sobretitulo" data-reveal>A clínica</p>
+        <h2 class="titulo" data-reveal style="--d:.08s">Um espaço para <em>você se sentir bem.</em></h2>
+      </div>
+      <p class="texto" data-reveal style="--d:.16s">Ambiente acolhedor, reservado e pensado em cada detalhe, na Av. Paulicéia, em Caieiras. Um lugar para chegar, respirar e cuidar de você.</p>
+    </div>
+
+    <div class="galeria">
+      <figure class="galeria__f galeria__f--a" data-reveal="img"><img src="img/clinica-recepcao.jpg" alt="Recepção da clínica com o monograma dourado na parede" width="900" height="1152" loading="lazy"></figure>
+      <figure class="galeria__f galeria__f--b" data-reveal="img" style="--d:.1s"><img src="img/clinica-atendimento.jpg" alt="Sala de atendimento da clínica" width="1000" height="1386" loading="lazy"></figure>
+      <figure class="galeria__f galeria__f--c" data-reveal="img" style="--d:.2s"><img src="img/clinica-procedimentos.jpg" alt="Sala de procedimentos com o monograma dourado" width="900" height="800" loading="lazy"></figure>
+      <figure class="galeria__f galeria__f--d" data-reveal="img" style="--d:.3s"><img src="img/clinica-poltrona.jpg" alt="Recepção com sofá e cantinho do café" width="922" height="1393" loading="lazy"></figure>
+    </div>
+
+    <div class="clinica__pe" data-reveal>
+      <p class="clinica__selo"><span aria-hidden="true"></span>Um espaço que acolhe a comunidade LGBTQ+</p>
+      <div class="acoes">
+        <a class="btn btn--cheio js-wa" data-msg="Olá, Gabi! Vim pelo site e gostaria de conhecer a clínica e agendar uma avaliação." href="https://wa.me/5511966367618">Agendar uma visita</a>
+        <a class="link-seta" href="#contato">Como chegar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Depoimentos -->
+<section class="secao depo" id="depoimentos">
+  <div class="cont">
+    <div class="cabeca cabeca--lado">
+      <div>
+        <p class="sobretitulo" data-reveal>Depoimentos</p>
+        <h2 class="titulo" data-reveal style="--d:.08s">Nota 5,0 no Google, <em>em 51 avaliações.</em></h2>
+      </div>
+      <div class="depo__ctrl" data-reveal style="--d:.16s">
+        <span class="depo__cont" aria-live="polite"><b id="depoAtual">01</b> / <span id="depoTotal">12</span></span>
+        <button class="seta" id="depoAnt" aria-label="Depoimento anterior">←</button>
+        <button class="seta" id="depoProx" aria-label="Próximo depoimento">→</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="depo__trilho" id="depoTrilho" tabindex="0" aria-label="Depoimentos de clientes">
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Trabalho excelente, atendeu demais as minhas expectativas em todos os sentidos. Realizei o tratamento de lipo sem cortes e fiquei extremamente feliz com o resultado.”</blockquote><figcaption>Jaqueline L.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Fiz um procedimento para celulite que melhorou da água pro vinho o aspecto da minha perna. O bronze é o melhor que já vi. Super indico!”</blockquote><figcaption>Tábata S.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Já estou em tratamento há 4 meses e meu corpo secou absurdamente. Estou muito feliz!”</blockquote><figcaption>Grazieli</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Atendimento maravilhoso. Perdi muitas medidas e não vejo a hora de retomar meus procedimentos.”</blockquote><figcaption>Cristiane L.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Fiz um procedimento de emagrecimento com ela e amei! Clínica organizada, o atendimento é único, tudo de primeira. Indico pra todo mundo!”</blockquote><figcaption>Karine M.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Melhor bronze, sem dúvidas. Fora a Gabi, que tem um atendimento maravilhoso e é um amor de pessoa.”</blockquote><figcaption>Jade A.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“A Gabi é maravilhosa, fiz diferentes procedimentos com ela e tive ótimos resultados em todos eles!”</blockquote><figcaption>Iara A.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“É dedicada no que faz, comprometida, atende a gente com alegria. Saio de lá sempre linda, entrega o que fala, e o resultado é maravilhoso.”</blockquote><figcaption>Jéssica C.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“A Gabi é maravilhosa, o espaço é incrível. Fui super bem atendida, ambiente acolhedor.”</blockquote><figcaption>Aline F.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“O trabalho da Gabrielle é incrível! Atendimento personalizado e sério. Ela é impecável.”</blockquote><figcaption>Jeane C.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Eu amei o atendimento, um ambiente super gostoso. Saímos de lá sempre mais lindas.”</blockquote><figcaption>Jaqueline V.</figcaption></figure>
+    <figure class="cartao"><div class="estrelas" aria-label="5 estrelas">★★★★★</div><blockquote>“Super indico! Profissional competente no que faz, muito simpática e educada, deixa a gente super à vontade. Adorei meu resultado.”</blockquote><figcaption>Suelen A.</figcaption></figure>
+  </div>
+  <div class="cont depo__pe">
+    <p class="depo__fonte">Avaliações reais publicadas no Google.</p>
+    <a class="btn btn--cheio js-wa" data-msg="Olá, Gabi! Vi os depoimentos no site e também quero o meu resultado. Gostaria de agendar uma avaliação." href="https://wa.me/5511966367618">Quero o meu resultado</a>
+  </div>
+</section>
+
+<!-- 9. Contato -->
+<section class="secao contato" id="contato">
+  <div class="cont contato__grid">
+    <div class="contato__txt">
+      <p class="sobretitulo" data-reveal>Localização e contato</p>
+      <h2 class="titulo" data-reveal style="--d:.08s">Sua avaliação começa <em>com uma conversa.</em></h2>
+
+      <dl class="dados">
+        <div data-reveal style="--d:.1s">
+          <dt>Endereço</dt>
+          <dd>Av. Paulicéia, 37, Sala 06<br>Laranjeiras, Caieiras, SP<br>CEP 07749-050</dd>
+        </div>
+        <div data-reveal style="--d:.16s">
+          <dt>Horário</dt>
+          <dd>Dias úteis, com atendimento até as 21h.<br>Atendimento com hora marcada.</dd>
+        </div>
+        <div data-reveal style="--d:.22s">
+          <dt>WhatsApp</dt>
+          <dd><a class="js-wa" href="https://wa.me/5511966367618">(11) 96636-7618</a></dd>
+        </div>
+        <div data-reveal style="--d:.28s">
+          <dt>Instagram</dt>
+          <dd><a href="https://www.instagram.com/estetica_gabrielleoliveira/" target="_blank" rel="noopener">@estetica_gabrielleoliveira</a></dd>
+        </div>
+      </dl>
+
+      <div class="contato__acoes" data-reveal>
+        <a class="btn btn--cheio js-wa" href="https://wa.me/5511966367618">Falar com a Gabi no WhatsApp</a>
+        <a class="link-seta" href="https://www.google.com/maps/search/?api=1&query=Av.+Paulic%C3%A9ia%2C+37+-+Sala+06+-+Laranjeiras%2C+Caieiras+-+SP%2C+07749-050" target="_blank" rel="noopener">Como chegar <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+
+    <div class="mapa" data-reveal="img">
+      <iframe title="Mapa: Av. Paulicéia, 37, Caieiras, SP" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Av.+Paulic%C3%A9ia%2C+37+-+Laranjeiras%2C+Caieiras+-+SP%2C+07749-050&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="cont rodape__in">
+    <a class="marca marca--rodape" href="#inicio" aria-label="Voltar ao início">
+      <img src="img/monograma.png" alt="" width="64" height="64" loading="lazy">
+      <span class="marca__txt">
+        <span class="marca__nome">Gabrielle Oliveira</span>
+        <span class="marca__sub">Estética Avançada</span>
+      </span>
+    </a>
+    <nav class="rodape__links" aria-label="Rodapé">
+      <a href="#lipo">Lipo sem corte</a>
+      <a href="#bronze">Bronze</a>
+      <a href="#tratamentos">Tratamentos</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <p class="rodape__fino">© <span id="anoAtual">2026</span> Gabrielle Oliveira Estética Avançada · Caieiras, SP<br>Os resultados variam de pessoa para pessoa.</p>
+  </div>
+</footer>
+
+<a class="wa-flutua js-wa" href="https://wa.me/5511966367618" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.300-.4.700-1.400a.5.5 0 0 0 0-.4l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.500a1 1 0 0 0-.700.300 2.900 2.900 0 0 0-.900 2.200 5 5 0 0 0 1.100 2.700 11.500 11.500 0 0 0 4.400 3.900c1.600.7 2.300.8 3.100.6a2.600 2.600 0 0 0 1.700-1.200 2.100 2.100 0 0 0 .200-1.200c-.1-.200-.300-.200-.500-.400Z"/></svg>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
