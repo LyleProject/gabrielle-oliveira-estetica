@@ -12,6 +12,18 @@
   var versao = document.documentElement.getAttribute('data-versao');
   $$('[data-v]').forEach(function (el) { if (el.dataset.v !== versao) el.remove(); });
 
+  /* Seletor de prévia: marca a versão que está no ar */
+  $$('.previa a').forEach(function (a) {
+    if (a.dataset.previa === versao) a.setAttribute('aria-current', 'true');
+  });
+
+  /* A chamada principal do hero leva a mensagem da época */
+  var msgEpoca = {
+    natal: 'Olá, Gabi! Vi o especial de Natal no site e quero me presentear com uma avaliação.',
+    'ano-novo': 'Olá, Gabi! Quero começar o ano cuidando de mim. Gostaria de agendar uma avaliação.'
+  };
+  $$('.js-wa-epoca').forEach(function (a) { if (msgEpoca[versao]) a.dataset.msg = msgEpoca[versao]; });
+
   /* Links do WhatsApp com mensagem pronta */
   $$('.js-wa').forEach(function (a) {
     a.href = 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(a.dataset.msg || MSG_PADRAO);
